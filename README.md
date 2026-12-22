@@ -14,8 +14,8 @@ Welcome to my GitHub profile!
 
 - CodeBlocks
 - Eclipse
-- Git & GitHub
 - NetBeans
+- Git & GitHub
 
 ### 📫 Connect With Me
 
