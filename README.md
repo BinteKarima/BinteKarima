@@ -10,6 +10,16 @@ Welcome to my GitHub profile!
 - 🔍 Exploring new technologies and building projects.
 - 🚀 Always eager to learn something new!
 
+### 💻 Programming Languages
+- C
+- Java
+- JavaScript (Currently Learning)
+
+### 🛠️ Tools & IDEs
+- CodeBlocks
+- Eclipse
+- NetBeans
+- Git & GitHub
 ### 🛠️ Technologies & Tools
 
 - CodeBlocks
